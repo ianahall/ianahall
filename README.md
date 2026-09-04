@@ -1,6 +1,6 @@
 # Ian Hall
 
-Designer and developer in Durham, North Carolina. I run [Tay Boy Interactive](https://tayboyinteractive.com), a small studio building digital products and petting cool dogs.
+Building thoughtful, AI-native products and petting good dogs in Durham, North Carolina.
 
 **In development**
 
@@ -9,5 +9,5 @@ Designer and developer in Durham, North Carolina. I run [Tay Boy Interactive](ht
 
 **Elsewhere**
 
-- Design work at [snacksdesign.com](https://snacksdesign.com)
+- Crafting standout digital products at [snacksdesign.com](https://snacksdesign.com)
 - Travel photography at [The View from Everywhere](https://ianahall.github.io/tvfe/)
