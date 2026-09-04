@@ -1,4 +1,4 @@
-# Ian Hall
+# Ian Addison Hall
 
 Building thoughtful, AI-native products and petting good dogs in Durham, North Carolina.
 
