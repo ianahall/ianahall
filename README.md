@@ -4,8 +4,8 @@ Building thoughtful, AI-native products and petting good dogs in Durham, North C
 
 **In development**
 
-- [Cheddar](https://cheddarcam.com) — a camera built for creative kids. Say cheese, snap a photo, tell its story.
-- Daisy — turns an epic day into a video diary, automatically. Coming soon.
+- [Cheddar](https://cheddar.cam) — a camera built for creative kids. Say cheese, snap a photo, tell its story.
+- [Dailies](https://dailies.cam) — turns an epic day into a video diary, automatically. 
 
 **Elsewhere**
 
